@@ -1,0 +1,15 @@
+.label-styles {
+  @apply flex flex-col gap-1 text-sm font-medium text-slate-700;
+}
+.input-styles {
+  @apply border border-slate-200 rounded-lg px-3 py-2.5 text-sm 
+         outline-none focus:ring-2 focus:ring-indigo-200 focus:border-indigo-400 
+         transition bg-white;
+}
+.error {
+  @apply text-xs text-red-600;
+}
+
+.submitted-text {
+  @apply border py-1 px-2 rounded bg-slate-300 text-sm text-slate-600 break-all;
+}
